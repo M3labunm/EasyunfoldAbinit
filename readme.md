@@ -1,7 +1,9 @@
 # Influence of chemical disorder on the formation energies and electronic structure of disordered refractory alloys
 
 ```text
-## Formation enthalpies as a function of composition
+Formation enthalpies as a function of composition
+<img width="2496" height="1203" alt="image" src="https://github.com/user-attachments/assets/c8a50c94-d5fe-4a92-b5b4-e87b75aac230" />
+
 ```
 
 
