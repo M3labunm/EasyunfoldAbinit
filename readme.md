@@ -1,5 +1,10 @@
 # Influence of chemical disorder on the formation energies and electronic structure of disordered refractory alloys
 
+```text
+## Formation enthalpies as a function of composition
+```
+
+
 # easyunfold — ABINIT Extension
 
 > The original [easyunfold](https://github.com/SMTG-Bham/easyunfold) supports VASP and CASTEP.  
