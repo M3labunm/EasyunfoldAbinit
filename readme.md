@@ -2,7 +2,7 @@
 
 ```text
 Formation enthalpies as a function of composition
-<img width="2496" height="1203" alt="image" src="https://github.com/user-attachments/assets/c8a50c94-d5fe-4a92-b5b4-e87b75aac230" />
+<img width="2496" height="1203" alt="image" src="[https://github.com/user-attachments/assets/c8a50c94-d5fe-4a92-b5b4-e87b75aac230](https://github.com/M3labunm/ElectronicBandStructure/tree/main/Figures/0K_enthalpy.png)" />
 
 ```
 
