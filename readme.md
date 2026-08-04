@@ -1,13 +1,11 @@
+# Influence of chemical disorder on the formation energies and electronic structure of disordered refractory alloys
+
 # easyunfold — ABINIT Extension
 
 > The original [easyunfold](https://github.com/SMTG-Bham/easyunfold) supports VASP and CASTEP.  
 > This repository extends its capabilities to fully support **ABINIT** calculations.
 
 ---
-
-# Influence of chemical disorder on the formation energies and electronic structure of disordered refractory alloys
-
-
 ## 🚀 Quick Start & Workflow
 
 ### 1. Install the Modified Files
