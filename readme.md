@@ -16,9 +16,15 @@
 > Composition-dependent DOS plots for A<sub>0.25</sub>B<sub>0.75</sub>, A<sub>0.5</sub>B<sub>0.5</sub> and A<sub>0.75</sub>B<sub>0.25</sub> compositions in SQS1 atomic arrangements for refractory binary alloys of (a) MoNb; (b) MoTa; (c) MoW; (d) NbTa; (e) WNb; and (f) WTa.
 
 > [!NOTE]
-> ## Composition dependent density of states plot
+> ## Composition dependent effective band structures plot
 > <img width="2496" height="1203" alt="image" src="https://raw.githubusercontent.com/M3labunm/ElectronicBandStructure/main/Figures/EBS_comp_fermie.png" />
 > Composition-dependent effective band structures (EBS) of refractory binary alloys (a) MoNb; (b) MoTa; (c) MoW; (d) NbTa; (e) WNb; and (f) WTa for A<sub>0.25</sub>B<sub>0.75</sub>, A<sub>0.5</sub>B<sub>0.5</sub> and A<sub>0.75</sub>B<sub>0.25</sub> compositions in respective SQS1 atomic arrangements, plotted along the Γ–H–N–Γ–P–H|P–N high-symmetry path of the BCC Brillouin zone. Energies are shifted such that the Fermi energy of each composition lies at <i>E</i> = 0 eV (dashed line), and the plotted intensity is proportional to the Bloch spectral weight <i>P</i><sub><b>K</b><i>m</i></sub>(<b>k</b><sub><i>i</i></sub>).
+
+> [!NOTE]
+> ## Composition dependent density of states plot
+> <img width="2496" height="1203" alt="image" src="https://raw.githubusercontent.com/M3labunm/ElectronicBandStructure/main/Figures/EBS_comp_fermie_sw.png" />
+> Composition-dependent persistent band structure plots of the refractory binary alloys, obtained from the EBS by retaining eigenstates with Bloch spectral weight (sw) above an alloy-specific threshold: (a) MoNb (sw ≥ 0.25); (b) MoTa (sw ≥ 0.25); (c) MoW (sw ≥ 0.2); (d) NbTa (sw ≥ 0.2); (e) WNb (sw ≥ 0.25); and (f) WTa (sw ≥ 0.25), for the A<sub>0.25</sub>B<sub>0.75</sub> (blue), A<sub>0.5</sub>B<sub>0.5</sub> (red), and A<sub>0.75</sub>B<sub>0.25</sub> (green) compositions in the SQS1 atomic arrangements. Energies are shifted such that the Fermi energy of each composition lies at <i>E</i> = 0 eV (dashed line).
+
 
 # easyunfold — ABINIT Extension
 
