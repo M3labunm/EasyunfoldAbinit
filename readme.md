@@ -15,6 +15,11 @@
 > <img width="2496" height="1203" alt="image" src="https://raw.githubusercontent.com/M3labunm/ElectronicBandStructure/main/Figures/DOS_comp_fermie.png" />
 > Composition-dependent DOS plots for A<sub>0.25</sub>B<sub>0.75</sub>, A<sub>0.5</sub>B<sub>0.5</sub> and A<sub>0.75</sub>B<sub>0.25</sub> compositions in SQS1 atomic arrangements for refractory binary alloys of (a) MoNb; (b) MoTa; (c) MoW; (d) NbTa; (e) WNb; and (f) WTa.
 
+> [!NOTE]
+> ## Composition dependent density of states plot
+> <img width="2496" height="1203" alt="image" src="https://raw.githubusercontent.com/M3labunm/ElectronicBandStructure/main/Figures/EBS_comp_fermie.png" />
+> Composition-dependent effective band structures (EBS) of refractory binary alloys (a) MoNb; (b) MoTa; (c) MoW; (d) NbTa; (e) WNb; and (f) WTa for $A_{0.25}B_{0.75}$, $A_{0.5}B_{0.5}$ and $A_{0.75}B_{0.25}$ compositions in respective SQS1 atomic arrangements, plotted along the $\Gamma$–H–N–$\Gamma$–P–H|P–N high-symmetry path of the BCC Brillouin zone. Energies are shifted such that the Fermi energy of each composition lies at $E = 0$ eV (dashed line), and the plotted intensity is proportional to the Bloch spectral weight $P_{\mathbf{K}m}(\mathbf{k}_i)$.
+
 # easyunfold — ABINIT Extension
 
 > The original [easyunfold](https://github.com/SMTG-Bham/easyunfold) supports VASP and CASTEP.  
