@@ -8,7 +8,7 @@
 > [!NOTE]
 > ## Free energies as a function of composition
 > <img width="2496" height="1203" alt="image" src="https://raw.githubusercontent.com/M3labunm/ElectronicBandStructure/main/Figures/FE_old.png" />
-> Composition-dependent computed free energies for UP-FR at 1200 K ($F_{1200K}$) compared with experimental Gibbs free energies ($G^{Expt.}_{1200K}$) data [1-3] at 1200 K for (a) MoNb; (b) MoTa; (c) MoW; (d) NbTa; (e) WNb; and (f) WTa.
+> Composition-dependent computed free energies for UP-FR at 1200 K (F<sub>1200K</sub>) compared with experimental Gibbs free energies (G<sup>Expt.</sup><sub>1200K</sub>) data at 1200 K for (a) MoNb; (b) MoTa; (c) MoW; (d) NbTa; (e) WNb; and (f) WTa.
 
 # easyunfold — ABINIT Extension
 
