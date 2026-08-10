@@ -18,7 +18,7 @@
 > [!NOTE]
 > ## Composition dependent density of states plot
 > <img width="2496" height="1203" alt="image" src="https://raw.githubusercontent.com/M3labunm/ElectronicBandStructure/main/Figures/EBS_comp_fermie.png" />
-> Composition-dependent effective band structures (EBS) of refractory binary alloys (a) MoNb; (b) MoTa; (c) MoW; (d) NbTa; (e) WNb; and (f) WTa for A<sub>0.25</sub>B<sub>0.75</sub>, A<sub>0.5</sub>B<sub>0.5</sub> and A<sub>0.75</sub>B<sub>0.25</sub> compositions in respective SQS1 atomic arrangements, plotted along the Γ–H–N–Γ–P–H|P–N high-symmetry path of the BCC Brillouin zone. Energies are shifted such that the Fermi energy of each composition lies at *E* = 0 eV (dashed line), and the plotted intensity is proportional to the Bloch spectral weight *P*<sub>**K** *m*</sub>(**k**<sub>*i*</sub>).
+> Composition-dependent effective band structures (EBS) of refractory binary alloys (a) MoNb; (b) MoTa; (c) MoW; (d) NbTa; (e) WNb; and (f) WTa for A<sub>0.25</sub>B<sub>0.75</sub>, A<sub>0.5</sub>B<sub>0.5</sub> and A<sub>0.75</sub>B<sub>0.25</sub> compositions in respective SQS1 atomic arrangements, plotted along the Γ–H–N–Γ–P–H|P–N high-symmetry path of the BCC Brillouin zone. Energies are shifted such that the Fermi energy of each composition lies at <i>E</i> = 0 eV (dashed line), and the plotted intensity is proportional to the Bloch spectral weight <i>P</i><sub><b>K</b><i>m</i></sub>(<b>k</b><sub><i>i</i></sub>).
 
 # easyunfold — ABINIT Extension
 
