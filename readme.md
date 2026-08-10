@@ -10,6 +10,11 @@
 > <img width="2496" height="1203" alt="image" src="https://raw.githubusercontent.com/M3labunm/ElectronicBandStructure/main/Figures/FE_old.png" />
 > Composition-dependent computed free energies for UP-FR at 1200 K (F<sub>1200K</sub>) compared with experimental Gibbs free energies (G<sup>Expt.</sup><sub>1200K</sub>) data at 1200 K for (a) MoNb; (b) MoTa; (c) MoW; (d) NbTa; (e) WNb; and (f) WTa.
 
+> [!NOTE]
+> ## Composition dependent density of states plot
+> <img width="2496" height="1203" alt="image" src="https://raw.githubusercontent.com/M3labunm/ElectronicBandStructure/main/Figures/DOS_comp_fermie.png" />
+> Composition-dependent DOS plots for A<sub>0.25</sub>B<sub>0.75</sub>, A<sub>0.5</sub>B<sub>0.5</sub> and A<sub>0.75</sub>B<sub>0.25</sub> compositions in SQS1 atomic arrangements for refractory binary alloys of (a) MoNb; (b) MoTa; (c) MoW; (d) NbTa; (e) WNb; and (f) WTa..
+
 # easyunfold — ABINIT Extension
 
 > The original [easyunfold](https://github.com/SMTG-Bham/easyunfold) supports VASP and CASTEP.  
