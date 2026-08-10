@@ -3,7 +3,7 @@
 > [!NOTE]
 > ## Formation enthalpies as a function of composition
 > <img width="2496" height="1203" alt="image" src="https://raw.githubusercontent.com/M3labunm/ElectronicBandStructure/main/Figures/0K_enthalpy.png" />
-> Composition-dependent 0 K formation enthalpies of the refractory binary alloys **(a)** MoNb; **(b)** MoTa; **(c)** MoW; **(d)** NbTa; **(e)** WNb; and **(f)** WTa, computed with spin-unpolarized full relaxation (UP-FR), spin-polarized full relaxation (SP-FR), spin-unpolarized relaxation under a cubic shape constraint (UP-BCC), and for the lowest-energy ordered structures identified from the AFLOW database (SU-ORD), compared with previous theoretical results.
+> Composition-dependent 0 K formation enthalpies of the refractory binary alloys (a) MoNb; (b) MoTa; (c) MoW; (d) NbTa; (e) WNb; and (f) WTa, computed with spin-unpolarized full relaxation (UP-FR), spin-polarized full relaxation (SP-FR), spin-unpolarized relaxation under a cubic shape constraint (UP-BCC), and for the lowest-energy ordered structures identified from the AFLOW database (SU-ORD), compared with previous theoretical results.
 
 > [!NOTE]
 > ## Free energies as a function of composition
